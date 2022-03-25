@@ -5,6 +5,10 @@ Welcome to the Commands Wiki page. This is a dedicated section for all the plugi
 | [ctag](#ctag) |
 | [cuntag](#cuntag) |
 | [lightfight](#lightfight) |
+| [help](#help) |
+| [reload](#reload) |
+| [set](#set) |
+| [toggle](#toggle) |
  
 ## ctag
 #### Permission: **lightfight.tag**
