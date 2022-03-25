@@ -161,7 +161,7 @@ If it is disabled, a player in combat will not be able to teleport using Enderpe
 ## timer-message
 Specify how to display the timer message in game. There are four available options:
 - ```ACTIONBAR```: displays an ActionBar right above the player's hotbar;
-- ```PROGRESS```: displays a progress right above the player's hotbar (check [messages.yml](https://github.com/Fulminazzo/LightFight/wiki/messages.yml) to edit the Progress characters);
+- ```PROGRESS```: displays a progress right above the player's hotbar (check [messages.yml](https://github.com/Fulminazzo/LightFight/wiki/Messages) to edit the Progress characters);
 - ```BOSSBAR```: displays a BossBar in the upper side of the screen;
 - ```NONE```: do not display anything.
 
