@@ -47,6 +47,10 @@ The plugin will automatically update all of its configuration files periodically
 ## player-ct
 This value enables or disables the combat tag for the players. If it is set to false, hitting a player will **NOT** put the hitters and the hitted in combat.
 
+<p align="center">
+    <img src="https://github.com/Fulminazzo/LightFight/blob/main/images/player-ct.png" alt="Player CT Preview">
+</p>
+
 ## entity-ct
 Just like [player-ct](#player-ct), setting this value to false will disable the combat tag for entities (that are not players).
 
@@ -64,6 +68,10 @@ This option has the same functionality of [pvp-backwards](#pvp-backwards), but o
 ## untag-player-on-death
 Setting the value of this key to  ```true``` means that when everybody that was hitting a player run away or get killed, the player wil be put out of combat and will be safe to logout.
 
+<p align="center">
+    <img src="https://github.com/Fulminazzo/LightFight/blob/main/images/untag-player-on-death.png" alt="Untag Player on Death Preview">
+</p>
+
 ## auto-respawn
 Self-explanatory: when the player dies, she/he will be automatically respawned.
 
@@ -72,6 +80,10 @@ The time (in seconds) that the combat tag should last before the player is safe 
 
 ## kill-on-quit
 If a player tries to log off while this option is set to true, she/he will be killed and her/his death will count as a kill by one of the hitters.
+
+<p align="center">
+    <img src="https://github.com/Fulminazzo/LightFight/blob/main/images/kill-on-quit.png" alt="Kill on Quit Preview">
+</p>
 
 ## kill-on-kick
 Just like [kill-on-quit](#kill-on-quit), but handles the "kick" part. You can enable the quit and disable the kick so that a user will be killed only when she/he logs off autonomously.
@@ -100,10 +112,13 @@ Similarly to [prevent-pvp](#prevent-pvp), enabling this option will prevent the 
 If the user tries to attack a player while [deny-on-pvp](#deny-on-pvp) is enabled, she/he will lose her/his grace status prematurely.
 **Only works if [prevent-pvp](#prevent-pvp) is disabled!**
 
+<p align="center">
+    <img src="https://github.com/Fulminazzo/LightFight/blob/main/images/grace-deny-on-pvp.png" alt="Grace Deny on PvP Preview">
+</p>
+
 ### deny-on-pve
 Similar to [deny-on-pvp](#deny-on-pvp), but extended to all the Minecraft entities.
 **Only works if [prevent-pve](#prevent-pve) is disabled!**
-
 
 ## ignored-worlds
 In here you can specify a list of all the ignored worlds. If the player is hit or hits and she/he is in one of these worlds, they will not be put in combat mode.
@@ -119,6 +134,10 @@ By setting this setting to  ```true```, if the player attacks or gets attacked w
 
 ## enable
 The [enable](#enable) section contains a list of many options that enable or disable some part of the gameplay during the combat tag status.
+
+<p align="center">
+    <img src="https://github.com/Fulminazzo/LightFight/blob/main/images/enable.png" alt="Enable Preview">
+</p>
 
 ### chat
 If it is disabled, a player in combat will not be able to chat.
@@ -145,6 +164,10 @@ Specify how to display the timer message in game. There are four available optio
 - ```BOSSBAR```: displays a BossBar in the upper side of the screen;
 - ```NONE```: do not display anything.
 
+<p align="center">
+    <img src="https://github.com/Fulminazzo/LightFight/blob/main/images/timer-message.png" alt="Timer Message Preview">
+</p>
+
 ## bossbar-color
 Choose the BossBar [timer-message](#timer-message) color. You can check a full list of BossBar Colors in https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html.
 **This option will only work if you are in 1.9 or above and the option [timer-message](#timer-message) is set to  ```BOSSBAR```.**
@@ -162,6 +185,10 @@ If this option is enabled, when a player gets hit by another user, they will bot
 ## glow-color
 Specify the color of the glow effect. You can check a full list of available colors [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/ChatColor.html).
 **[glow-color](#glow-color) will only work if [glow-enabled](#glow-enabled) is set to  ```true```.**
+
+<p align="center">
+    <img src="https://github.com/Fulminazzo/LightFight/blob/main/images/glow-color.png" alt="Glow Color Preview">
+</p>
 
 ## whitelisted-commands
 By default the plugin blocks every command issued while the user is in combat mode. However, in here you can specify the commands that should be allowed. Keep in mind that specifying a command alias will also work, since the plugin tries to get every command from the server with every alias.
