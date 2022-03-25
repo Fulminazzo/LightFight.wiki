@@ -1,4 +1,5 @@
 This is the Configuration Page of LightFight. In here you will any information regarding the plugin config.yml entries and its features. It is advised to read this guide carefully in order to better understand how to properly set the values for the plugin. Alternatively, every key is commented to remind you of what it does and how to eventually change it.
+You can change every option in this page with the ingame command [/lightfight set](https://github.com/Fulminazzo/LightFight/wiki/Commands#set)
 
 | Options |
 | ------- |
