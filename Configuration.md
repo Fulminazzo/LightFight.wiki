@@ -33,6 +33,9 @@ You can change every option in this page with the ingame command [/lightfight se
 | [enable-drop](#drop) |
 | [enable-teleport](#teleport) |
 | [enable-enderpearls](#enderpearls) |
+| [barriers](#barriers) |
+| [barrier-type](#barrier-type) |
+| [barrier-block](#barrier-block) |
 | [timer-message](#timer-message) |
 | [bossbar-color](#bossbar-color) |
 | [broadcast-message](#broadcast-message) |
@@ -157,6 +160,18 @@ If it is disabled, a player in combat will not be able to teleport (or be telepo
 
 ### enderpearls
 If it is disabled, a player in combat will not be able to teleport using Enderpearls.
+
+## barriers
+LightFight is compatible with WorldGuard and more specifically with the flag "pvp". If a player is in combat and this option is active, she/he will not be able to enter a pvp deny zone.
+
+## barrier-type
+In here you can specify how you want to push back the player that tries to enter a "pvp deny" zone. There are three available options:
+- ```BLOCK```: places blocks in the zone walls;
+- ```KNOCKBACK```: knocks back the player that tries to enter;
+- ```NONE```: prevents the player to access that area.
+
+## barrier-block
+If [barrier-type](#barrier-type) is set to  ```BLOCK```, here you can specify which block. Keep in mind that some blocks (like RED_STAINED_GLASS) will not be available in some versions.
 
 ## timer-message
 Specify how to display the timer message in game. There are four available options:
