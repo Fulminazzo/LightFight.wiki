@@ -36,6 +36,7 @@ You can change every option in this page with the ingame command [/lightfight se
 | [barriers](#barriers) |
 | [barrier-type](#barrier-type) |
 | [barrier-block](#barrier-block) |
+| [barrier-radius](#barrier-radius) |
 | [timer-message](#timer-message) |
 | [bossbar-color](#bossbar-color) |
 | [broadcast-message](#broadcast-message) |
@@ -172,6 +173,10 @@ In here you can specify how you want to push back the player that tries to enter
 
 ## barrier-block
 If [barrier-type](#barrier-type) is set to  ```BLOCK```, here you can specify which block. Keep in mind that some blocks (like RED_STAINED_GLASS) will not be available in some versions.
+
+
+## barrier-radius
+If [barrier-type](#barrier-type) is set to  ```BLOCK```, here you can specify the radius of the wall.
 
 ## timer-message
 Specify how to display the timer message in game. There are four available options:
