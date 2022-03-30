@@ -69,6 +69,7 @@ Manually reload the plugin configuration files. Remember that the plugin reload 
 #### Permission: **lightfight.set**
 #### Aliases: **[set]**
 #### Syntax: **/lightfight set <entry> <value>**
+
 ```set``` is a special command that allows you to automatically update and modify entries in the [config.yml](https://github.com/Fulminazzo/LightFight/wiki/Configuration) file. The plugin will help you by suggesting all the possible values for the specified key. If the entry is a list, for example [ignored-worlds](https://github.com/Fulminazzo/LightFight/wiki/Configuration#ignored-worlds), you can add or remove values by using the command ```/lightfight set ignored.worlds **<world-name>**```. It will automatically add or remove, if it is already removed or added.
 
 <p align="center">
