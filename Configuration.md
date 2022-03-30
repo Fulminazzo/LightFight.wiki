@@ -46,10 +46,10 @@ You can change every option in this page with the ingame command [/lightfight se
 | [ignored-projectiles](#ignored-projectiles) |
  
 ## auto-update
-The plugin will automatically update all of its configuration files periodically. If you do not like this behaviour, you can disable it by setting this value to "false". The reload can be done manually using the command [/lightfight reload](https://github.com/Fulminazzo/LightFight/wiki/Commands#lightfight-reload).
+The plugin will automatically update all of its configuration files periodically. If you do not like this behaviour, you can disable it by setting this value to  ```false```. The reload can be done manually using the command [/lightfight reload](https://github.com/Fulminazzo/LightFight/wiki/Commands#lightfight-reload).
 
 ## player-ct
-This value enables or disables the combat tag for the players. If it is set to false, hitting a player will **NOT** put the hitters and the hitted in combat.
+This value enables or disables the combat tag for the players. If it is set to  ```false```, hitting a player will **NOT** put the hitters and the hitted in combat.
 
 <p align="center">
     <img src="https://github.com/Fulminazzo/LightFight/blob/main/images/player-ct.png" alt="Player CT Preview">
@@ -70,7 +70,7 @@ The plugin offers the ability to enable or disable a player's PvP mode. By setti
 This option has the same functionality of [pvp-backwards](#pvp-backwards), but only extended to general entities (not players).
 
 ## untag-player-on-death
-Setting the value of this key to  ```true``` means that when everybody that was hitting a player run away or get killed, the player wil be put out of combat and will be safe to logout.
+Setting the value of this key to  ```true``` means that when everybody that were hitting a player run away or get killed, the player wil be put out of combat and will be safe to logout.
 
 <p align="center">
     <img src="https://github.com/Fulminazzo/LightFight/blob/main/images/untag-player-on-death.png" alt="Untag Player on Death Preview">
@@ -83,7 +83,7 @@ Self-explanatory: when the player dies, she/he will be automatically respawned.
 The time (in seconds) that the combat tag should last before the player is safe again. Hitting again another player will reset the timer.
 
 ## kill-on-quit
-If a player tries to log off while this option is set to true, she/he will be killed and her/his death will count as a kill by one of the hitters.
+If a player in combat tries to log off while this option is set to true, she/he will be killed and her/his death will count as a kill by one of the hitters.
 
 <p align="center">
     <img src="https://github.com/Fulminazzo/LightFight/blob/main/images/kill-on-quit.png" alt="Kill on Quit Preview">
@@ -99,7 +99,7 @@ The following are all grace section. "Grace" is a status where the player that l
 The time (in minutes) that the grace should last. This will be calculated according to the player's first login in the server and not the first activation of the plugin.
 
 ### pvp
-Setting this value to  ```true``` will keep the player safe from other users trying to attack her/him.
+Setting this value to  ```true```  will keep the player safe from other users trying to attack her/him.
 
 ### pve
 Similar to [pvp](#pvp), but for all the other Minecraft entities.
@@ -128,7 +128,7 @@ Similar to [deny-on-pvp](#deny-on-pvp), but extended to all the Minecraft entiti
 In here you can specify a list of all the ignored worlds. If the player is hit or hits and she/he is in one of these worlds, they will not be put in combat mode.
 
 ## ignore-fishing-rod
-If set to false, when the user tries to pull towards herself/himself another entity (or player), they will be both tagged.
+If set to  ```false```, when the user tries to pull towards herself/himself another entity (or player), they will be both tagged.
 
 ## ignore-creative
 If this option is disabled, even players in Creative Gamemode will be put in combat when hitting someone.
@@ -185,7 +185,7 @@ Specify how to display the timer message in game. There are four available optio
 </p>
 
 ## bossbar-color
-Choose the BossBar [timer-message](#timer-message) color. You can check a full list of BossBar Colors in https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html.
+Choose the BossBar [timer-message](#timer-message) color. You can check a full list of BossBar Colors [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html).
 **This option will only work if you are in 1.9 or above and the option [timer-message](#timer-message) is set to  ```BOSSBAR```.**
 
 ## broadcast-message
